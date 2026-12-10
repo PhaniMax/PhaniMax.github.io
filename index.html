@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phanindra Mekala · Portfolio</title>
+<meta name="claude:search" content="Portfolio of Phanindra Mekala, a software and AI engineer. A toy crane claw lifts colourful 3D shipping containers on a blue background and opens them to show experience, projects, skills, education and contact links.">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,700,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Figtree:wght@400;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+@property --w{syntax:'<length>';inherits:true;initial-value:0px}
+@property --h{syntax:'<length>';inherits:true;initial-value:0px}
+@property --d{syntax:'<length>';inherits:true;initial-value:0px}
+:root{box-sizing:border-box;color-scheme:light;--disp:'Clash Display','Space Grotesk',sans-serif;--body:'Cabinet Grotesk','Figtree',sans-serif;--e:cubic-bezier(.55,0,.25,1);padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0;padding:0}
+html,body{height:100%;overflow-x:hidden}
+body{background:linear-gradient(#0f74e0,#1f93f2 55%,#46b8ff);font-family:var(--body);color:#fff;display:flex;flex-direction:column}
+nav{height:72px;flex:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 48px;position:relative;z-index:200}
+.logo{font:700 30px var(--disp);letter-spacing:-.05em}
+.links{display:flex;gap:26px}
+.links button{background:0;border:0;color:#e6f3ff;font:700 15px var(--body);cursor:pointer;padding:6px 0}
+.talk{justify-self:end;color:#fff;font:600 17px var(--disp);text-decoration:none}
+main{flex:1;min-height:560px;position:relative;overflow:hidden;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:44px 44px}
+.word{position:absolute;top:58%;left:50%;translate:-50% -50%;font:700 clamp(60px,16vw,300px) var(--disp);letter-spacing:-.04em}
+.depot{position:absolute;left:48px;top:44px;font-size:11px;letter-spacing:.2em;color:#d7ecff}.depot b{color:#ffd23f}
+.pill{position:absolute;bottom:10px;left:50%;translate:-50%;z-index:150;padding:8px 18px;border-radius:99px;background:#ffffff30;backdrop-filter:blur(8px);font:800 11px var(--body);letter-spacing:.18em;white-space:nowrap;pointer-events:none}
+.box{position:absolute;left:0;top:0;width:var(--w);height:var(--h);transform-style:preserve-3d;transition:--w .85s var(--e),--h .85s var(--e),--d .85s var(--e),transform .85s var(--e),translate .2s}
+.box:not(.held):hover,.box:not(.held):focus-within{translate:0 -10px}
+.f{position:absolute;left:50%;top:50%;border:1px solid #0004;background:repeating-linear-gradient(90deg,#ffffff26 0 4%,transparent 4% 6%,#0000002b 6% 9%,transparent 9% 11%) var(--c);translate:-50% -50%}
+.back{width:var(--w);height:var(--h);transform:rotateY(180deg) translateZ(calc(var(--d)/2))}
+.end{width:var(--d);height:var(--h);background-color:var(--s);transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
+.end.r{transform:rotateY(90deg) translateZ(calc(var(--w)/2))}
+.end::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#0005}
+.top{width:var(--w);height:var(--d);transform:rotateX(90deg) translateZ(calc(var(--h)/2))}
+.bot{width:var(--w);height:var(--d);background-color:var(--s);transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
+.in{width:var(--w);height:var(--h);transform:translateZ(calc(var(--d)/2 - 2px));background:#0e1736;display:block;overflow-y:auto;overscroll-behavior:contain;padding:22px clamp(14px,4%,36px);font-size:15px;color:#dfe5f5;line-height:1.5;opacity:0;transition:opacity .4s}
+.open .in{opacity:1}
+h3{font:700 1.15em var(--disp);color:#fff;margin:1.1em 0 0}small{display:block;color:#a9b6d8;font-size:.9em}.in ul{list-style:disc;padding-left:1.2em;margin-top:.35em}.in p{margin:.5em 0}
+.k{color:var(--c);filter:brightness(1.5);font-weight:800;font-size:.85em}
+h2{font:700 2.1em/1.1 var(--disp);color:#fff;margin:.1em 0 .25em;outline:0}h2 i{font:italic 400 1.12em 'Instrument Serif',serif;color:var(--c);filter:brightness(1.4)}
+li b{color:#fff}
+a.in-a{color:#fff;font-weight:700;text-underline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:.35em;margin-top:.4em}.chips span{border:1px solid #ffffff40;border-radius:99px;padding:.1em .7em}
+.btn{display:inline-block;background:var(--c);color:#fff;border-radius:99px;padding:.35em 1em;margin:.5em .2em 0;font-weight:800;text-decoration:none}
+.front{position:absolute;inset:0;transform:translateZ(calc(var(--d)/2));transform-style:preserve-3d;background:0;border:0;color:#fff;cursor:pointer;outline:0}
+.open .front{pointer-events:none}
+.door{position:absolute;top:0;bottom:0;width:50%;left:0;transform-origin:left;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.34,1.35,.5,1)}
+.door+.door{left:50%;transform-origin:right}
+.door>span{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden;border:1px solid #0006;background:repeating-linear-gradient(90deg,#ffffff26 0 8%,transparent 8% 12%,#0000002b 12% 18%,transparent 18% 22%) var(--c)}
+.door>span.inside{transform:rotateY(180deg);background-color:var(--s)}
+.open .door{transform:rotateY(-122deg)}.open .door+.door{transform:rotateY(122deg)}
+.label{position:absolute;top:6%;left:0;width:var(--w);padding-left:calc(var(--w)*.05);font:700 calc(var(--h)*.27)/.84 var(--disp);text-align:left;white-space:pre}
+.door+.door .label{left:calc(var(--w)/-2)}
+.tag{position:absolute;right:8%;bottom:8%;font:800 10px var(--body);letter-spacing:.2em}
+.front:focus-visible .door>span:first-child{box-shadow:inset 0 0 0 4px #ffd23f}
+.claw,.claw *{position:absolute;pointer-events:none}
+.claw{inset:0;z-index:140}
+.metal{background:linear-gradient(#fff,#c9d1dc);box-shadow:0 5px 12px #0a3d7a55;border-radius:10px}
+.rail{left:0;right:0;top:10px;height:16px;border-radius:0}.rail::after{content:"";position:absolute;left:0;right:0;top:7px;border-top:2px dashed #8895a855}
+.car{width:68px;height:34px;top:2px;left:-34px}.car::before,.car::after{content:"";position:absolute;width:9px;height:9px;border-radius:9px;background:#7d8aa0;top:7px;left:13px}.car::after{left:46px}
+.rod{width:10px;left:-5px;top:30px;background:linear-gradient(90deg,#9aa4b2,#fff,#9aa4b2)}
+.head{width:72px;height:34px;left:-36px;top:0}
+.arm{top:12px;height:10px;width:calc(var(--span)/2);right:0}.arm.r{right:auto;left:0}
+.fin{top:12px;width:10px;height:var(--fh);left:calc(var(--span)/-2 - 5px);transform-origin:top;transition:rotate .24s cubic-bezier(.34,1.6,.6,1),height .75s}
+.fin.r{left:calc(var(--span)/2 - 5px)}
+.opened .fin{rotate:16deg}.opened .fin.r{rotate:-16deg}
+#x,#car,#rod,#hy,.arm,.fin{transition-property:transform,height,width,left,right,rotate;transition-duration:.75s;transition-timing-function:var(--e)}
+.nav2{position:absolute;bottom:12px;left:0;right:0;z-index:160;display:flex;gap:10px;justify-content:center}.nav2[hidden]{display:none}.nav2 button{border:0;border-radius:99px;padding:10px 20px;font:800 14px var(--body);cursor:pointer;background:#ffd23f;color:#172f80;box-shadow:0 5px 14px #0a3d7a55}.nav2 button+button{background:#fff}
+.now *{transition:none!important}
+@media(max-width:700px){.in{font-size:13px!important}nav{height:96px;padding:6px 14px;grid-template-columns:1fr 1fr}.links{grid-row:2;grid-column:1/3;justify-content:center}.depot,.pill{display:none}.tag{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav><div class="logo">phani</div><div class="links"><button data-go="1">Work</button><button data-go="4">Projects</button><button data-go="8">About</button><button data-go="11">Contact</button></div><a class="talk" href="mailto:phanindramekala6@gmail.com">Let’s Talk ↗</a></nav>
+<main>
+<div class="word" aria-hidden="true">PORTFOLIO</div>
+<p class="depot">PHANINDRA’S DEPOT · <b>12 CONTAINERS</b> · 2026</p>
+<div class="claw opened" aria-hidden="true"><div class="rail metal"></div><div id="x" style="left:0;top:0"><div class="car metal" id="car"></div><div class="rod" id="rod"></div><div id="hy"><div class="head metal"></div><div class="arm metal"></div><div class="arm r metal"></div><div class="fin metal"></div><div class="fin r metal"></div></div></div></div>
+<div class="nav2" hidden><button id="back">← Back to all containers</button><button id="nxt">Next →</button></div>
+<div class="pill">PICK A CONTAINER ↓</div>
+</main>
+<script>
+const R=['#e5322d','#a91f1b'],O=['#f26a1f','#b84a10'],U=['#1d55d8','#123a9c'],Y=['#f6b919','#c08a0a'],G=['#97a1ad','#6c7682'],T=['#12906a','#0a6248'],N=['#2546b8','#172f80'],GH='https://github.com/PhaniMax',a=(u,t,c='in-a')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${t}</a>`,ul=l=>'<ul>'+l.map(x=>`<li>${x}</li>`).join('')+'</ul>',item=(t,m,l)=>`<h3>${t}</h3><small>${m}</small>${ul(l)}`,chips=(t,l)=>`<h3>${t}</h3><div class="chips">`+l.split(', ').map(x=>`<span>${x}</span>`).join('')+'</div>';
+const C=[
+[...R,'PORT\nFOLIO','PHANI','Hello','Hi, I’m <i>Phanindra Mekala.</i>','<p><b>AI/ML Engineer · Data Scientist · Python Developer · Full Stack Developer · Software Engineer</b></p><p>Software Developer Intern at Sony India Software Center and a B.Tech CSE (AI &amp; ML) graduate. Pick any container to see my experience, projects, skills and more.</p>'],
+[...O,'WORK\nAT SONY','02','Experience','Sony India <i>Software Center</i>',item('Software Developer Intern','June 2026 – Present · Bengaluru, Karnataka',['Architected a game-agnostic Dynamic Video Understanding pipeline that identifies gameplay context and orchestrates game-specific perception and analysis agents across genres.','Designed a multi-modal, multi-agent architecture fusing video, audio, telemetry and SDK inputs with fast/slow processing for structured game-state extraction.','Built a confidence-driven verification system with shared graph memory, evidence validation and versioned game profiles, achieving 85% accuracy on evaluated samples.','Developing a scalable gameplay intelligence framework for downstream AI applications; patent filing planned for its dynamic orchestration architecture.'])],
+[...U,'T-\nSYSTEMS','03','Experience','T-Systems <i>internship</i>',item('Python Developer Intern','May 2025 – July 2025 · Bengaluru, Karnataka',['Developed an SAP BASIS Non-Standard Effort Estimation Tool in Python, a desktop app with a user-friendly GUI, to automate effort, cost and pricing calculations across SAP AMS workload and complexity scenarios.','Automated FTE, cost and price calculations by support type, issue priority (P1–P5), EU/Non-EU rate cards and activities such as OPM, SC-OPM and CDM.','Built data processing and estimation logic that reduced manual effort and estimation time by about 80%.','Packaged it as a standalone .exe with PyInstaller for use across teams.','Worked with stakeholders and domain experts to refine the logic, accuracy and usability, gaining exposure to the bid lifecycle, pricing and proposal support.'])],
+[...Y,'AI\nINTERN','04','Experience','Early <i>AI internships</i>',item('Generative AI Intern · Reality AI','May 2024 – September 2024',['Developed and optimised a generative AI personalised storybook system using Tensor Art, Leonardo.AI, Midjourney and ComfyUI, adapting children’s photos into story characters.','Applied advanced prompt engineering and automated AI workflows to produce print-ready illustrated storybooks.','Collaborated in a startup on end-to-end generative content workflows, improving personalisation and engagement.'])+item('Artificial Intelligence Intern · CodSoft','April 2024 – May 2024',['Developed a Python rule-based chatbot using conditional logic and basic NLP.','Simulated real-time conversations, demonstrating chatbot design fundamentals.'])],
+[...G,'BACKEND\nPROJECTS','05','Projects','Distributed <i>backends</i>',item('Uber Clone','Spring Boot, Kafka, Redis, PostgreSQL, Docker',['Distributed ride-booking platform with microservices managing users, drivers, rides, payments and notifications.','Real-time ride matching, live location tracking and event-driven ride lifecycle using WebSockets and Kafka.','Secure, scalable setup with Spring Cloud Gateway, Eureka, JWT, Redis caching and Docker.'])+item(a(GH+'/Patient-Management-System','Patient Management System ↗'),'Java, Spring Boot, Kafka, gRPC, Docker',['Services for patient records, authentication, billing, analytics and notifications.','Event-driven communication with Kafka, gRPC between services, JWT with Spring Cloud API Gateway.','Docker Compose containers and integration tests with JUnit 5 and RestAssured.'])+item(a(GH+'/url-Shortener','Distributed URL Shortener ↗'),'Java, Spring Boot, MySQL, Redis',['High-performance URL generation, redirection and retrieval.','Redis caching to cut database lookups and latency under high traffic.','Optimised indexing and hashing for short-code generation, lookup and storage.'])],
+[...R,'AI / ML\nPROJECTS','06','Projects','AI and <i>machine learning</i>',item('IntraGPT · Secure Offline Document Q&amp;A','Hugging Face models such as Mistral',['Local AI assistant answering from internal documents without internet access, protecting privacy.','Document parsing, embedding and retrieval for real-time Q&amp;A over PDFs.','Designed for safe, scalable, offline corporate use.'])+item('Malaria Detection and Parasite Classification','TensorFlow / Keras, CNNs',['Two-stage pipeline: detect infected cells, then classify parasite species.','Preprocessing, augmentation and precision, recall, F1 and accuracy evaluation for resource-limited settings.','GPU-accelerated training and inference.'])+item('Cardiovascular and Hypertension Risk Predictor','scikit-learn, Flask, Render',['Chained Decision Tree outputs into an SVM, reaching 92% test accuracy.','Feature engineering on BMI, blood pressure and age.','Deployed with Flask on Render for real-time access.'])],
+[...U,'DATA &\nVISION','07','Projects','Forecasting, <i>recommenders, VR</i>',item('Bitcoin Price Prediction','Time series forecasting',['Compared Conv1D (98.70%), LSTM (98.65%), N-Beats (98.68%) and Prophet (75.32%) with preprocessing, feature engineering and tuning.','98.76% accuracy with a Dense ANN and 98.72% with an ensemble.'])+item('Grocery Recommendation System','pandas, scikit-learn',['Collaborative filtering, content-based filtering and Apriori association rules.','Personalised suggestions from purchase history, evaluated with support, confidence and lift.'])+item('VR 180 Immersive Experience Platform','PyTorch, OpenCV, CNNs',['Converts 2D videos into stereoscopic VR 180 using depth estimation, disparity mapping and frame interpolation.','3D scene reconstruction and stereoscopic rendering.','Scalable automated pipeline with progress tracking, preview and a user-friendly UI.'])],
+[...T,'TECH\nSKILLS','08','Skills','Technical <i>skills</i>',chips('Programming','Java, Python, C, SQL, OOP, DSA')+chips('Backend and web','Spring Boot, Spring Data JPA, Hibernate, Spring Security, JWT, REST APIs, gRPC, Flask, Django, Streamlit')+chips('Frontend and testing','React.js, JavaScript, HTML, CSS, Bootstrap 5')+chips('AI and machine learning','LangChain, LangGraph, RAG, Ollama, Hugging Face, Computer Vision, LLMs, TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn')+chips('Databases and caching','MySQL, PostgreSQL, MongoDB, Redis, DBMS')+chips('Distributed systems','Apache Kafka, Microservices, Spring Cloud, API Gateway, Event-Driven, WebSockets')+chips('Cloud, DevOps and tools','AWS (Basic), Docker, Kubernetes, Git, GitHub, Maven, Postman, Swagger, Linux, Openpyxl, Tkinter, AI-assisted Development (Vibe Coding)')+chips('Data visualisation','Power BI, Tableau, Excel')],
+[...N,'MY\nEDUCATION','09','Education','Where I <i>studied</i>','<h3>B.Tech, Computer Science and Engineering (AI &amp; ML)</h3><p>R.V.R &amp; J.C College of Engineering, Guntur<br>2022 – 2026<br>CGPA: 8.95 / 10</p>'],
+[...O,'CERTIFI-\nCATES','10','Certifications','My <i>certificates</i>',ul(['TensorFlow Bootcamp for Deep Learning · Udemy, 2024','Machine Learning · Udemy, 2024','Artificial Intelligence A-Z (PyTorch) · Udemy, 2024'])],
+[...Y,'ACHIEVE-\nMENTS','11','Achievements','Extra <i>cargo</i>',ul(['Solved 300+ DSA problems on LeetCode, GeeksforGeeks and Code360 (arrays, strings, recursion, sorting, problem-solving).','2nd place in the college short film competition (2nd year) for creativity and narrative direction.'])],
+[...T,'CONTACT\nME','12','Contact','Let’s <i>talk</i>','<p>phanindramekala6@gmail.com<br>+91 90594 37620<br>Bengaluru, Karnataka</p><div><a class="btn" href="mailto:phanindramekala6@gmail.com">Email me ↗</a>'+a('https://www.linkedin.com/in/phanindra-mekala/','LinkedIn ↗','btn')+a(GH,'GitHub ↗','btn')+'</div>']];
+const tilt=[6,16,-10,12,-14,-12,14,-7,10,-9,8,-13],grid=(xs)=>tilt.map((z,i)=>[xs[i%4]+(i>>2&1?.04:-.01),[.62,.76,.91][i>>2],-14,i%2?24:-24,z]),
+desk=grid([.13,.37,.61,.85]),phone=grid([.14,.38,.62,.84]);
+const $=s=>document.querySelector(s),S=$('main'),claw=$('.claw'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const wait=s=>new Promise(r=>setTimeout(r,calm.matches?0:s*1000));
+let held=null,busy=false,next=null;
+const B=C.map((c,i)=>{const e=document.createElement('div');e.className='box';e.style.cssText=`--c:${c[0]};--s:${c[1]}`;
+const name=c[2].replace('\n',' '),door=t=>`<span class="door"><span><span class="label">${c[2]}</span>${t}</span><span class="inside"></span></span>`;
+e.innerHTML=['back','end','end r','top','bot'].map(n=>`<div class="f ${n}"></div>`).join('')+`<div class="f in" style="translate:-50% -50%" inert><div class="k">${c[4]}</div><h2 tabindex="-1">${c[5]}</h2>${c[6]}</div><button class="front" aria-label="Open container: ${c[4]} (${name})">${door('')}${door(`<span class="tag">${c[3]}</span>`)}</button>`;
+e.querySelector('.front').onclick=()=>go(i);S.appendChild(e);return e});
+function size(open){const W=S.clientWidth,H=S.clientHeight,p=W<=700;
+if(open)return{p,w:Math.min(780,W-28),h:Math.min(560,H-170),d:p?40:110};
+const w=p?W*.29:Math.max(170,Math.min(250,W*.17));return{p,w,h:w*(p?.6:.43),d:w*(p?.5:.4)}}
+function place(i,up){const e=B[i],s=size(up),W=S.clientWidth,H=S.clientHeight,q=desk[i],pos=s.p?phone[i]:q;
+const x=up?W/2:Math.max(s.w/2,Math.min(W-s.w/2,pos[0]*W)),y=up?100+s.h/2:Math.min(H-s.h/2-14,pos[1]*H);
+e.style.setProperty('--w',s.w+'px');e.style.setProperty('--h',s.h+'px');e.style.setProperty('--d',s.d+'px');
+e.style.transform=`translate(${x-s.w/2}px,${y-s.h/2}px) perspective(1400px) rotateX(${up?-2:q[2]}deg) rotateY(${up?-3:q[3]}deg) rotateZ(${up?0:q[4]}deg)`;
+e.style.zIndex=up?120:Math.round(pos[1]*100);return{x,top:y-s.h/2,...s}}
+function move(x,y,s,t){claw.querySelectorAll('#x,#car,#rod,#hy,.arm,.fin').forEach(n=>n.style.transitionDuration=t+'s');
+$('#x').style.transform=`translateX(${x}px)`;$('#hy').style.transform=`translateY(${y}px)`;$('#rod').style.height=Math.max(0,y-28)+'px';
+claw.style.setProperty('--span',s.w*1.04+'px');claw.style.setProperty('--fh',s.h*.7+'px')}
+function ui(){$('.nav2').hidden=held===null;$('.pill').hidden=held!==null}
+async function put(){const e=B[held];$('.nav2').hidden=true;e.classList.remove('open');e.querySelector('.in').inert=true;await wait(.45);
+const t=place(held,false);move(t.x,t.top-30,t,.85);await wait(.85);claw.classList.add('opened');await wait(.24);e.classList.remove('held');held=null;ui()}
+async function close(){if(busy||held===null)return;busy=true;const i=held;await put();move(S.clientWidth/2,46,size(),.75);busy=false;B[i].querySelector('.front').focus({preventScroll:true});
+if(next!==null){const n=next;next=null;go(n)}}
+async function go(i){if(busy){next=i;return}if(held===i){B[i].querySelector('h2').focus({preventScroll:true});return}busy=true;
+if(held!==null)await put();
+let t=place(i,false);move(t.x,70,t,.75);await wait(.75);move(t.x,t.top-30,t,.56);await wait(.56);
+claw.classList.remove('opened');B[i].classList.add('held');await wait(.24);
+held=i;t=place(i,true);move(t.x,t.top-30,t,.95);await wait(.95);
+B[i].classList.add('open');B[i].querySelector('.in').inert=false;await wait(.75);
+B[i].querySelector('h2').focus({preventScroll:true});ui();busy=false;
+if(next!==null){const n=next;next=null;go(n)}}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function layout(){B.forEach((_,i)=>{const t=place(i,i===held);if(i===held)move(t.x,t.top-30,t,0)});if(held===null)move(S.clientWidth/2,46,size(),0)}
+addEventListener('resize',layout);$('#back').onclick=close;$('#nxt').onclick=()=>go((held+1)%B.length);
+S.classList.add('now');held=0;claw.classList.remove('opened');B[0].classList.add('held','open');B[0].querySelector('.in').inert=false;layout();ui();S.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>S.classList.remove('now')));
+</script></body></html>
