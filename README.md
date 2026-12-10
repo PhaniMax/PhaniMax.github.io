@@ -34,4 +34,4 @@ HTML5 · CSS3 (custom properties, `@property`, 3D transforms) · Vanilla JavaScr
 
 ---
 
-© 2026 Phanindra Mekala. Feel free to take inspiration, but please don't copy the content or clone the design as your own.
+© 2026 Phanindra Mekala. 
